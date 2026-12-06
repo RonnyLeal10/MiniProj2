@@ -58,7 +58,7 @@ A implementação contemplou:
 - Criação das interfaces de listagem e dos formulários;
 - Integração com os serviços, módulos Vuex e rotas do frontend;
 - Associação dos especialistas aos grupos de animais existentes;
-- Operações CRUD — criação, consulta, atualização e eliminação.
+- Operações CRUD - criação, consulta, atualização e eliminação.
 
 ### 4.2. Gestão de Patrocinadores (Sponsors)
 
